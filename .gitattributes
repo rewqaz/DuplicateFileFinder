@@ -1,0 +1,5 @@
+*.ipynb text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.sqlite3 binary
